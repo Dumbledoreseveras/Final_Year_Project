@@ -1,0 +1,1 @@
+ALLOWED_HOSTS = ['emotion-music-player.herokuapp.com', 'localhost:8000', '127.0.0.1', '198.211.99.20']
